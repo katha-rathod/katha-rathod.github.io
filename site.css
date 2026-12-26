@@ -2,7 +2,7 @@
 /* ---------- Design tokens ---------- */
 :root{
   color-scheme:light;
-  --burgundy:#75233b;--tan:#deb995;--espresso:#391c22;--sand:#eedcca;--pale:#e4c3a3;--line:#dfc7b2;--ink:#321c1b;--mute:#664a40;--cream:#fff9f2;
+  --burgundy:#75233b;--warm-cream:#fff5e4;--espresso:#391c22;--sand:#fbf1e2;--pale:#f5e5cb;--line:#e8d8c4;--ink:#321c1b;--mute:#664a40;--cream:#fffdf8;
   /* type: 1.25 scale on a 16px base */
   --t-sm:.875rem;--t-md:1rem;--t-lg:1.25rem;--t-xl:1.5625rem;--t-h3:clamp(1.5625rem,1.2rem + 1.4vw,2.25rem);--t-h2:clamp(1.953rem,1.4rem + 2.2vw,3.052rem);--t-h1:clamp(2.6rem,1.5rem + 4.3vw,4.768rem);
   /* spacing: 8px grid with a 4px half-step */
@@ -36,7 +36,7 @@ button{font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer}
 .btn.light{background:var(--cream);border-color:var(--cream);color:var(--burgundy)}.btn.line{background:none;border-color:var(--burgundy);color:var(--burgundy)}.btn.quiet{background:none;border-color:var(--line);color:var(--ink)}
 .btn:active{opacity:.8}.btn[disabled]{opacity:.4;pointer-events:none}
 /* ---------- Header ---------- */
-.top{position:sticky;top:0;z-index:20;background:var(--tan);color:var(--ink)}
+.top{position:sticky;top:0;z-index:20;background:var(--warm-cream);color:var(--ink)}
 .top.stuck{background:var(--cream);color:var(--ink);box-shadow:0 1px 0 var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .top a{color:inherit;text-decoration:none}.brand{font-size:1.125rem;font-weight:700;letter-spacing:-.03em;padding-block:var(--s3)}
@@ -45,7 +45,7 @@ nav{display:flex;gap:var(--s6)}nav a{display:flex;align-items:center;min-height:
 .menu .ic+.ic,.menu[aria-expanded=true] .ic{display:none}.menu[aria-expanded=true] .ic+.ic{display:block}
 .progress{position:absolute;inset:auto 0 0;height:2px;background:var(--burgundy);transform:scaleX(var(--p,0));transform-origin:left}
 /* ---------- Hero ---------- */
-.hero{background:var(--tan);color:var(--ink);overflow:hidden}
+.hero{background:var(--warm-cream);color:var(--ink);overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:var(--s8);align-items:center;min-height:min(640px,calc(100svh - 64px))}
 .copy{padding-block:var(--s12);min-width:0}
 .role{font-weight:600;color:var(--burgundy);margin-bottom:var(--s4)}
@@ -92,7 +92,7 @@ nav{display:flex;gap:var(--s6)}nav a{display:flex;align-items:center;min-height:
 /* ---------- Skills, contact ---------- */
 .wide{grid-column:span 2}.solid{background:var(--burgundy);border-color:var(--burgundy);color:var(--cream)}.solid p,.solid>.ic{color:var(--cream)}.card .foot{margin-top:var(--s3);color:var(--ink);font-weight:600}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:var(--s2)}.chips li{padding:var(--s2) var(--s3);border:1px solid var(--line);border-radius:var(--r-sm);font-size:var(--t-sm);font-weight:500}
-.contact{position:relative;overflow:hidden;background:var(--tan);color:var(--ink);text-align:center;padding-block:clamp(var(--s20),11vw,9rem)}.contact .wrap{position:relative}.contact h2{font-size:var(--t-h1)}.contact p{margin-block:var(--s4) var(--s6);color:var(--espresso)}.contact .btns{justify-content:center}
+.contact{position:relative;overflow:hidden;background:var(--warm-cream);color:var(--ink);text-align:center;padding-block:clamp(var(--s20),11vw,9rem)}.contact .wrap{position:relative}.contact h2{font-size:var(--t-h1)}.contact p{margin-block:var(--s4) var(--s6);color:var(--espresso)}.contact .btns{justify-content:center}
 footer{background:var(--espresso);color:var(--pale);font-size:var(--t-sm)}footer .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px}footer a{color:var(--cream);padding-block:var(--s3)}
 /* ---------- Dialog ---------- */
 dialog{background:var(--cream);width:min(720px,100% - 2rem);max-height:min(88dvh,800px);padding:clamp(var(--s6),4vw,var(--s10));border:0;border-radius:var(--r-lg);color:var(--ink);overscroll-behavior:contain}
